@@ -37,7 +37,7 @@ void recur(int p, int* a) {
 
 int main() {
     freopen("combo.in", "r", stdin);
-	freopen("combo.out", "w", stdout);
+    freopen("combo.out", "w", stdout);
 
     scanf("%d", &n);
     scanf("%d %d %d", &fj[0], &fj[1], &fj[2]);
